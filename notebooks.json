@@ -24,6 +24,30 @@
     "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/Challenge1C_FINAL 1.ipynb&branch=main"
   },
   {
+    "title": "PART 1: SUMMARY",
+    "description": "",
+    "metadata": {},
+    "image": "build/_assets/previews/notebooks_ScienceHubChallenge2026_Notebook-TEAM3-2A_preview.png",
+    "link": "notebooks/sciencehubchallenge2026-notebook-team3-2a",
+    "org": "ESA-eodashboards",
+    "repo": "eodashboard-notebooks",
+    "source": "local",
+    "path": "notebooks/ScienceHubChallenge2026_Notebook-TEAM3-2A.ipynb",
+    "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/ScienceHubChallenge2026_Notebook-TEAM3-2A.ipynb&branch=main"
+  },
+  {
+    "title": "PART 1: SUMMARY",
+    "description": "",
+    "metadata": {},
+    "image": "build/_assets/previews/notebooks_Team4_Challenge2C_HeatVulnerability_Turin_preview.png",
+    "link": "notebooks/team4-challenge2c-heatvulnerability-turin",
+    "org": "ESA-eodashboards",
+    "repo": "eodashboard-notebooks",
+    "source": "local",
+    "path": "notebooks/Team4_Challenge2C_HeatVulnerability_Turin.ipynb",
+    "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/Team4_Challenge2C_HeatVulnerability_Turin.ipynb&branch=main"
+  },
+  {
     "title": "Using the NASA VEDA EOAPI",
     "description": "",
     "metadata": {
@@ -36,6 +60,18 @@
     "source": "local",
     "path": "notebooks/veda_api_bids_2023.ipynb",
     "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/veda_api_bids_2023.ipynb&branch=main"
+  },
+  {
+    "title": "1D. Synergy between air pollution and urban heat: linking NO2, LST, and air temperature",
+    "description": "",
+    "metadata": {},
+    "image": "build/_assets/previews/notebooks_Team2_Final_Notebook_preview.png",
+    "link": "notebooks/team2-final-notebook",
+    "org": "ESA-eodashboards",
+    "repo": "eodashboard-notebooks",
+    "source": "local",
+    "path": "notebooks/Team2_Final_Notebook.ipynb",
+    "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/Team2_Final_Notebook.ipynb&branch=main"
   },
   {
     "title": "Earth System Science Hub Challenge 1: Exploring our atmosphere with EarthCARE",
