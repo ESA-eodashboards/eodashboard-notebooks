@@ -1,40 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-stylesheet type="text/xsl" href="http://localhost:3000/sitemap_style.xsl" ?>
+<?xml-stylesheet type="text/xsl" href="http://pre.render/sitemap_style.xsl" ?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>http://localhost:3000</loc>
+    <loc>http://pre.render</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/external-notebooks/group1/2025-bids-eodashboard/readme</loc>
+    <loc>http://pre.render/external-notebooks/group1/2025-bids-eodashboard/readme</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/external-notebooks/group1/2025-bids-eodashboard/notebook/urban-health-and-megacities</loc>
+    <loc>http://pre.render/external-notebooks/group1/2025-bids-eodashboard/notebook/urban-health-and-megacities</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/notebooks/fire-impact-analysis</loc>
+    <loc>http://pre.render/notebooks/challenge1c-final-1</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/notebooks/inland-water-with-edc</loc>
+    <loc>http://pre.render/notebooks/fire-impact-analysis</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/notebooks/oceanographic-patterns-clustering</loc>
+    <loc>http://pre.render/notebooks/inland-water-with-edc</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/notebooks/openchallangenotebook-earthcare-cloud-aerosols-int</loc>
+    <loc>http://pre.render/notebooks/oceanographic-patterns-clustering</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/notebooks/openchallangenotebook-team-5-challenge-3-timeserie</loc>
+    <loc>http://pre.render/notebooks/openchallangenotebook-earthcare-cloud-aerosols-int</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/notebooks/openchallengenotebook-c1-jessel-hezzi-roussel</loc>
+    <loc>http://pre.render/notebooks/openchallangenotebook-team-5-challenge-3-timeserie</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/notebooks/veda-api-bids-2023</loc>
+    <loc>http://pre.render/notebooks/openchallengenotebook-c1-jessel-hezzi-roussel</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/notebooks/eodashboard-stac-access/eodashboard-stac-access</loc>
+    <loc>http://pre.render/notebooks/veda-api-bids-2023</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/notebooks/nightlights-notebook/night-lights-blending</loc>
+    <loc>http://pre.render/notebooks/eodashboard-stac-access/eodashboard-stac-access</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/notebooks/nightlights-notebook/night-lights-blending</loc>
   </url>
 </urlset>
