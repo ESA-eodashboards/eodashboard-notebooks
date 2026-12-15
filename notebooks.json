@@ -182,18 +182,6 @@
     "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/science-hub-challenge-september-2026/Team2_Final_Notebook.ipynb&branch=main"
   },
   {
-    "title": "<a id='section1'></a><span style='color:#C0CA33; font-size:40px'>Vegetation resilience to the 2018\u20132020 drought in Angola: <br>How do land cover types differ?</span>",
-    "description": "",
-    "metadata": {},
-    "image": "build/_assets/previews/notebooks_science-hub-challenge-november-2026_ScienceHubChallengeNov2026_Notebook-Team-2-Vegetation_Drought_preview.png",
-    "link": "notebooks/science-hub-challenge-november-2026/sciencehubchallengenov2026-notebook-team-2-vegetat",
-    "org": "ESA-eodashboards",
-    "repo": "eodashboard-notebooks",
-    "source": "local",
-    "path": "notebooks/science-hub-challenge-november-2026/ScienceHubChallengeNov2026_Notebook-Team-2-Vegetation_Drought.ipynb",
-    "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/science-hub-challenge-november-2026/ScienceHubChallengeNov2026_Notebook-Team-2-Vegetation_Drought.ipynb&branch=main"
-  },
-  {
     "title": "PART 1: SUMMARY",
     "description": "",
     "metadata": {},
