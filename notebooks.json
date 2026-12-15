@@ -1,27 +1,15 @@
 [
   {
-    "title": "Earth System Science Hub Challenge 3: Time series interpolation techniques for remote sensing - Fran, Denise, Mae",
+    "title": "K-means clustering analysis of oceanographic patterns in the Mediterranean Sea",
     "description": "",
     "metadata": {},
-    "image": "build/_assets/previews/notebooks_OpenChallangeNotebook-TEAM-5_CHALLENGE-3_Timeseries-Interpolation_UPDATED_preview.png",
-    "link": "notebooks/openchallangenotebook-team-5-challenge-3-timeserie",
+    "image": "build/_assets/previews/notebooks_Oceanographic patterns clustering_preview.png",
+    "link": "notebooks/oceanographic-patterns-clustering",
     "org": "ESA-eodashboards",
     "repo": "eodashboard-notebooks",
     "source": "local",
-    "path": "notebooks/OpenChallangeNotebook-TEAM-5_CHALLENGE-3_Timeseries-Interpolation_UPDATED.ipynb",
-    "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/OpenChallangeNotebook-TEAM-5_CHALLENGE-3_Timeseries-Interpolation_UPDATED.ipynb&branch=main"
-  },
-  {
-    "title": "PART 1: SUMMARY",
-    "description": "",
-    "metadata": {},
-    "image": "build/_assets/previews/notebooks_Challenge1C_FINAL 1_preview.png",
-    "link": "notebooks/challenge1c-final-1",
-    "org": "ESA-eodashboards",
-    "repo": "eodashboard-notebooks",
-    "source": "local",
-    "path": "notebooks/Challenge1C_FINAL 1.ipynb",
-    "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/Challenge1C_FINAL 1.ipynb&branch=main"
+    "path": "notebooks/Oceanographic patterns clustering.ipynb",
+    "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/Oceanographic patterns clustering.ipynb&branch=main"
   },
   {
     "title": "PART 1: SUMMARY",
@@ -36,6 +24,30 @@
     "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/ScienceHubChallenge2026_Notebook-TEAM3-2A.ipynb&branch=main"
   },
   {
+    "title": "Evaluation of Fire Impact on Populated Areas on a European Site",
+    "description": "",
+    "metadata": {},
+    "image": "build/_assets/previews/notebooks_Fire_impact_analysis_preview.png",
+    "link": "notebooks/fire-impact-analysis",
+    "org": "ESA-eodashboards",
+    "repo": "eodashboard-notebooks",
+    "source": "local",
+    "path": "notebooks/Fire_impact_analysis.ipynb",
+    "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/Fire_impact_analysis.ipynb&branch=main"
+  },
+  {
+    "title": "Exploring Inland Water Bodies with Sentinel-2 data in EDC",
+    "description": "",
+    "metadata": {},
+    "image": "build/_assets/previews/notebooks_Inland_water_with_EDC_preview.png",
+    "link": "notebooks/inland-water-with-edc",
+    "org": "ESA-eodashboards",
+    "repo": "eodashboard-notebooks",
+    "source": "local",
+    "path": "notebooks/Inland_water_with_EDC.ipynb",
+    "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/Inland_water_with_EDC.ipynb&branch=main"
+  },
+  {
     "title": "PART 1: SUMMARY",
     "description": "",
     "metadata": {},
@@ -46,6 +58,18 @@
     "source": "local",
     "path": "notebooks/Team4_Challenge2C_HeatVulnerability_Turin.ipynb",
     "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/Team4_Challenge2C_HeatVulnerability_Turin.ipynb&branch=main"
+  },
+  {
+    "title": "Earth System Science Open Challenge 1: L. Jessel, S. Hezzi, M. Roussel",
+    "description": "",
+    "metadata": {},
+    "image": "build/_assets/previews/notebooks_OpenChallengeNotebook_C1_Jessel-Hezzi-Roussel_preview.png",
+    "link": "notebooks/openchallengenotebook-c1-jessel-hezzi-roussel",
+    "org": "ESA-eodashboards",
+    "repo": "eodashboard-notebooks",
+    "source": "local",
+    "path": "notebooks/OpenChallengeNotebook_C1_Jessel-Hezzi-Roussel.ipynb",
+    "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/OpenChallengeNotebook_C1_Jessel-Hezzi-Roussel.ipynb&branch=main"
   },
   {
     "title": "Using the NASA VEDA EOAPI",
@@ -60,6 +84,30 @@
     "source": "local",
     "path": "notebooks/veda_api_bids_2023.ipynb",
     "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/veda_api_bids_2023.ipynb&branch=main"
+  },
+  {
+    "title": "PART 1: SUMMARY",
+    "description": "",
+    "metadata": {},
+    "image": "build/_assets/previews/notebooks_Challenge1C_FINAL 1_preview.png",
+    "link": "notebooks/challenge1c-final-1",
+    "org": "ESA-eodashboards",
+    "repo": "eodashboard-notebooks",
+    "source": "local",
+    "path": "notebooks/Challenge1C_FINAL 1.ipynb",
+    "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/Challenge1C_FINAL 1.ipynb&branch=main"
+  },
+  {
+    "title": "Earth System Science Hub Challenge 3: Time series interpolation techniques for remote sensing - Fran, Denise, Mae",
+    "description": "",
+    "metadata": {},
+    "image": "build/_assets/previews/notebooks_OpenChallangeNotebook-TEAM-5_CHALLENGE-3_Timeseries-Interpolation_UPDATED_preview.png",
+    "link": "notebooks/openchallangenotebook-team-5-challenge-3-timeserie",
+    "org": "ESA-eodashboards",
+    "repo": "eodashboard-notebooks",
+    "source": "local",
+    "path": "notebooks/OpenChallangeNotebook-TEAM-5_CHALLENGE-3_Timeseries-Interpolation_UPDATED.ipynb",
+    "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/OpenChallangeNotebook-TEAM-5_CHALLENGE-3_Timeseries-Interpolation_UPDATED.ipynb&branch=main"
   },
   {
     "title": "1D. Synergy between air pollution and urban heat: linking NO2, LST, and air temperature",
@@ -86,80 +134,6 @@
     "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/OpenChallangeNotebook-EarthCARE_Cloud_Aerosols_Interactions.ipynb&branch=main"
   },
   {
-    "title": "Evaluation of Fire Impact on Populated Areas on a European Site",
-    "description": "",
-    "metadata": {},
-    "image": "build/_assets/previews/notebooks_Fire_impact_analysis_preview.png",
-    "link": "notebooks/fire-impact-analysis",
-    "org": "ESA-eodashboards",
-    "repo": "eodashboard-notebooks",
-    "source": "local",
-    "path": "notebooks/Fire_impact_analysis.ipynb",
-    "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/Fire_impact_analysis.ipynb&branch=main"
-  },
-  {
-    "title": "K-means clustering analysis of oceanographic patterns in the Mediterranean Sea",
-    "description": "",
-    "metadata": {},
-    "image": "build/_assets/previews/notebooks_Oceanographic patterns clustering_preview.png",
-    "link": "notebooks/oceanographic-patterns-clustering",
-    "org": "ESA-eodashboards",
-    "repo": "eodashboard-notebooks",
-    "source": "local",
-    "path": "notebooks/Oceanographic patterns clustering.ipynb",
-    "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/Oceanographic patterns clustering.ipynb&branch=main"
-  },
-  {
-    "title": "Exploring Inland Water Bodies with Sentinel-2 data in EDC",
-    "description": "",
-    "metadata": {},
-    "image": "build/_assets/previews/notebooks_Inland_water_with_EDC_preview.png",
-    "link": "notebooks/inland-water-with-edc",
-    "org": "ESA-eodashboards",
-    "repo": "eodashboard-notebooks",
-    "source": "local",
-    "path": "notebooks/Inland_water_with_EDC.ipynb",
-    "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/Inland_water_with_EDC.ipynb&branch=main"
-  },
-  {
-    "title": "Earth System Science Open Challenge 1: L. Jessel, S. Hezzi, M. Roussel",
-    "description": "",
-    "metadata": {},
-    "image": "build/_assets/previews/notebooks_OpenChallengeNotebook_C1_Jessel-Hezzi-Roussel_preview.png",
-    "link": "notebooks/openchallengenotebook-c1-jessel-hezzi-roussel",
-    "org": "ESA-eodashboards",
-    "repo": "eodashboard-notebooks",
-    "source": "local",
-    "path": "notebooks/OpenChallengeNotebook_C1_Jessel-Hezzi-Roussel.ipynb",
-    "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/OpenChallengeNotebook_C1_Jessel-Hezzi-Roussel.ipynb&branch=main"
-  },
-  {
-    "title": "eodashboard STAC access",
-    "description": "",
-    "metadata": {
-      "image": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/refs/heads/main/collections/SMOS_OS/SMOS_OS.png"
-    },
-    "image": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/refs/heads/main/collections/SMOS_OS/SMOS_OS.png",
-    "link": "notebooks/eodashboard-stac-access/eodashboard-stac-access",
-    "org": "ESA-eodashboards",
-    "repo": "eodashboard-notebooks",
-    "source": "local",
-    "path": "notebooks/eodashboard_STAC_access/eodashboard_STAC_access.ipynb",
-    "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/eodashboard_STAC_access/eodashboard_STAC_access.ipynb&branch=main"
-  },
-  {
-    "title": "PART 1: SUMMARY",
-    "description": "",
-    "metadata": {},
-    "image": "build/_assets/previews/notebooks_science-hub-challenge-september-2026_Challenge1C_FINAL 1_preview.png",
-    "link": "notebooks/science-hub-challenge-september-2026/challenge1c-final-1",
-    "org": "ESA-eodashboards",
-    "repo": "eodashboard-notebooks",
-    "source": "local",
-    "path": "notebooks/science-hub-challenge-september-2026/Challenge1C_FINAL 1.ipynb",
-    "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/science-hub-challenge-september-2026/Challenge1C_FINAL 1.ipynb&branch=main"
-  },
-  {
     "title": "PART 1: SUMMARY",
     "description": "",
     "metadata": {},
@@ -184,6 +158,18 @@
     "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/science-hub-challenge-september-2026/Team4_Challenge2C_HeatVulnerability_Turin.ipynb&branch=main"
   },
   {
+    "title": "PART 1: SUMMARY",
+    "description": "",
+    "metadata": {},
+    "image": "build/_assets/previews/notebooks_science-hub-challenge-september-2026_Challenge1C_FINAL 1_preview.png",
+    "link": "notebooks/science-hub-challenge-september-2026/challenge1c-final-1",
+    "org": "ESA-eodashboards",
+    "repo": "eodashboard-notebooks",
+    "source": "local",
+    "path": "notebooks/science-hub-challenge-september-2026/Challenge1C_FINAL 1.ipynb",
+    "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/science-hub-challenge-september-2026/Challenge1C_FINAL 1.ipynb&branch=main"
+  },
+  {
     "title": "1D. Synergy between air pollution and urban heat: linking NO2, LST, and air temperature",
     "description": "",
     "metadata": {},
@@ -194,54 +180,6 @@
     "source": "local",
     "path": "notebooks/science-hub-challenge-september-2026/Team2_Final_Notebook.ipynb",
     "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/science-hub-challenge-september-2026/Team2_Final_Notebook.ipynb&branch=main"
-  },
-  {
-    "title": "Monitoring socio-economic activities with nighttime light maps",
-    "description": "",
-    "metadata": {},
-    "image": "build/_assets/previews/notebooks_nightlights_notebook_Night_Lights_Blending_preview.png",
-    "link": "notebooks/nightlights-notebook/night-lights-blending",
-    "org": "ESA-eodashboards",
-    "repo": "eodashboard-notebooks",
-    "source": "local",
-    "path": "notebooks/nightlights_notebook/Night_Lights_Blending.ipynb",
-    "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/nightlights_notebook/Night_Lights_Blending.ipynb&branch=main"
-  },
-  {
-    "title": "PART 1: SUMMARY",
-    "description": "",
-    "metadata": {},
-    "image": "build/_assets/previews/notebooks_science-hub-challenge-november-2026_ScienceHubChallengeNov2026_Notebook-Team1-tree mortality_preview.png",
-    "link": "notebooks/science-hub-challenge-november-2026/sciencehubchallengenov2026-notebook-team1-tree-mor",
-    "org": "ESA-eodashboards",
-    "repo": "eodashboard-notebooks",
-    "source": "local",
-    "path": "notebooks/science-hub-challenge-november-2026/ScienceHubChallengeNov2026_Notebook-Team1-tree mortality.ipynb",
-    "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/science-hub-challenge-november-2026/ScienceHubChallengeNov2026_Notebook-Team1-tree mortality.ipynb&branch=main"
-  },
-  {
-    "title": "Raging Fires and Back to Baseline? Tracking Vegetation Resilience from Space",
-    "description": "",
-    "metadata": {},
-    "image": "build/_assets/previews/notebooks_science-hub-challenge-november-2026_Team3_Challenge_Vegetation resilience to fire_Notebook_preview.png",
-    "link": "notebooks/science-hub-challenge-november-2026/team3-challenge-vegetation-resilience-to-fire-note",
-    "org": "ESA-eodashboards",
-    "repo": "eodashboard-notebooks",
-    "source": "local",
-    "path": "notebooks/science-hub-challenge-november-2026/Team3_Challenge_Vegetation resilience to fire_Notebook.ipynb",
-    "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/science-hub-challenge-november-2026/Team3_Challenge_Vegetation resilience to fire_Notebook.ipynb&branch=main"
-  },
-  {
-    "title": "PART 1: SUMMARY",
-    "description": "",
-    "metadata": {},
-    "image": "build/_assets/previews/notebooks_science-hub-challenge-november-2026_Challenge1C_FINAL 1_preview.png",
-    "link": "notebooks/science-hub-challenge-november-2026/challenge1c-final-1",
-    "org": "ESA-eodashboards",
-    "repo": "eodashboard-notebooks",
-    "source": "local",
-    "path": "notebooks/science-hub-challenge-november-2026/Challenge1C_FINAL 1.ipynb",
-    "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/science-hub-challenge-november-2026/Challenge1C_FINAL 1.ipynb&branch=main"
   },
   {
     "title": "<a id='section1'></a><span style='color:#C0CA33; font-size:40px'>Vegetation resilience to the 2018\u20132020 drought in Angola: <br>How do land cover types differ?</span>",
@@ -259,13 +197,13 @@
     "title": "PART 1: SUMMARY",
     "description": "",
     "metadata": {},
-    "image": "build/_assets/previews/notebooks_science-hub-challenge-november-2026_Team4_Challenge2C_HeatVulnerability_Turin_preview.png",
-    "link": "notebooks/science-hub-challenge-november-2026/team4-challenge2c-heatvulnerability-turin",
+    "image": "build/_assets/previews/notebooks_science-hub-challenge-november-2026_ScienceHubChallengeNov2026_Notebook-Team1-tree mortality_preview.png",
+    "link": "notebooks/science-hub-challenge-november-2026/sciencehubchallengenov2026-notebook-team1-tree-mor",
     "org": "ESA-eodashboards",
     "repo": "eodashboard-notebooks",
     "source": "local",
-    "path": "notebooks/science-hub-challenge-november-2026/Team4_Challenge2C_HeatVulnerability_Turin.ipynb",
-    "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/science-hub-challenge-november-2026/Team4_Challenge2C_HeatVulnerability_Turin.ipynb&branch=main"
+    "path": "notebooks/science-hub-challenge-november-2026/ScienceHubChallengeNov2026_Notebook-Team1-tree mortality.ipynb",
+    "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/science-hub-challenge-november-2026/ScienceHubChallengeNov2026_Notebook-Team1-tree mortality.ipynb&branch=main"
   },
   {
     "title": "PART 1: SUMMARY",
@@ -278,6 +216,56 @@
     "source": "local",
     "path": "notebooks/science-hub-challenge-november-2026/ScienceHubChallengeNov2026_Notebook_Team_Biomass.ipynb",
     "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/science-hub-challenge-november-2026/ScienceHubChallengeNov2026_Notebook_Team_Biomass.ipynb&branch=main"
+  },
+  {
+    "title": "PART 1: SUMMARY",
+    "description": "",
+    "metadata": {},
+    "image": "build/_assets/previews/notebooks_science-hub-challenge-november-2026_Team4_Challenge2C_HeatVulnerability_Turin_preview.png",
+    "link": "notebooks/science-hub-challenge-november-2026/team4-challenge2c-heatvulnerability-turin",
+    "org": "ESA-eodashboards",
+    "repo": "eodashboard-notebooks",
+    "source": "local",
+    "path": "notebooks/science-hub-challenge-november-2026/Team4_Challenge2C_HeatVulnerability_Turin.ipynb",
+    "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/science-hub-challenge-november-2026/Team4_Challenge2C_HeatVulnerability_Turin.ipynb&branch=main"
+  },
+  {
+    "title": "Raging Fires and Back to Baseline? Tracking Vegetation Resilience from Space",
+    "description": "",
+    "metadata": {},
+    "image": "build/_assets/previews/notebooks_science-hub-challenge-november-2026_Team3_Challenge_Vegetation resilience to fire_Notebook_preview.png",
+    "link": "notebooks/science-hub-challenge-november-2026/team3-challenge-vegetation-resilience-to-fire-note",
+    "org": "ESA-eodashboards",
+    "repo": "eodashboard-notebooks",
+    "source": "local",
+    "path": "notebooks/science-hub-challenge-november-2026/Team3_Challenge_Vegetation resilience to fire_Notebook.ipynb",
+    "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/science-hub-challenge-november-2026/Team3_Challenge_Vegetation resilience to fire_Notebook.ipynb&branch=main"
+  },
+  {
+    "title": "Monitoring socio-economic activities with nighttime light maps",
+    "description": "",
+    "metadata": {},
+    "image": "build/_assets/previews/notebooks_nightlights_notebook_Night_Lights_Blending_preview.png",
+    "link": "notebooks/nightlights-notebook/night-lights-blending",
+    "org": "ESA-eodashboards",
+    "repo": "eodashboard-notebooks",
+    "source": "local",
+    "path": "notebooks/nightlights_notebook/Night_Lights_Blending.ipynb",
+    "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/nightlights_notebook/Night_Lights_Blending.ipynb&branch=main"
+  },
+  {
+    "title": "eodashboard STAC access",
+    "description": "",
+    "metadata": {
+      "image": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/refs/heads/main/collections/SMOS_OS/SMOS_OS.png"
+    },
+    "image": "https://raw.githubusercontent.com/eurodatacube/eodash-assets/refs/heads/main/collections/SMOS_OS/SMOS_OS.png",
+    "link": "notebooks/eodashboard-stac-access/eodashboard-stac-access",
+    "org": "ESA-eodashboards",
+    "repo": "eodashboard-notebooks",
+    "source": "local",
+    "path": "notebooks/eodashboard_STAC_access/eodashboard_STAC_access.ipynb",
+    "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/eodashboard_STAC_access/eodashboard_STAC_access.ipynb&branch=main"
   },
   {
     "title": "URBAN HEALTH AND MEGACITIES: THE CASE OF NEW DELHI",
