@@ -182,6 +182,78 @@
     "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/science-hub-challenge-september-2026/Team2_Final_Notebook.ipynb&branch=main"
   },
   {
+    "title": "<a id='section1'></a><span style='color:#C0CA33; font-size:40px'>Vegetation resilience to the 2018\u20132020 drought in Angola: <br>How do land cover types differ?</span>",
+    "description": "",
+    "metadata": {},
+    "image": "build/_assets/previews/notebooks_science-hub-challenge-november-2026_ScienceHubChallengeNov2026_Notebook-Team-2-Vegetation_Drought_preview.png",
+    "link": "notebooks/science-hub-challenge-november-2026/sciencehubchallengenov2026-notebook-team-2-vegetat",
+    "org": "ESA-eodashboards",
+    "repo": "eodashboard-notebooks",
+    "source": "local",
+    "path": "notebooks/science-hub-challenge-november-2026/ScienceHubChallengeNov2026_Notebook-Team-2-Vegetation_Drought.ipynb",
+    "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/science-hub-challenge-november-2026/ScienceHubChallengeNov2026_Notebook-Team-2-Vegetation_Drought.ipynb&branch=main"
+  },
+  {
+    "title": "PART 1: SUMMARY",
+    "description": "",
+    "metadata": {},
+    "image": "build/_assets/previews/notebooks_science-hub-challenge-november-2026_ScienceHubChallengeNov2026_Notebook-Team1-tree mortality_preview.png",
+    "link": "notebooks/science-hub-challenge-november-2026/sciencehubchallengenov2026-notebook-team1-tree-mor",
+    "org": "ESA-eodashboards",
+    "repo": "eodashboard-notebooks",
+    "source": "local",
+    "path": "notebooks/science-hub-challenge-november-2026/ScienceHubChallengeNov2026_Notebook-Team1-tree mortality.ipynb",
+    "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/science-hub-challenge-november-2026/ScienceHubChallengeNov2026_Notebook-Team1-tree mortality.ipynb&branch=main"
+  },
+  {
+    "title": "PART 1: SUMMARY",
+    "description": "",
+    "metadata": {},
+    "image": null,
+    "link": "notebooks/science-hub-challenge-november-2026/sciencehubchallengenov2026-notebook-team-biomass",
+    "org": "ESA-eodashboards",
+    "repo": "eodashboard-notebooks",
+    "source": "local",
+    "path": "notebooks/science-hub-challenge-november-2026/ScienceHubChallengeNov2026_Notebook_Team_Biomass.ipynb",
+    "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/science-hub-challenge-november-2026/ScienceHubChallengeNov2026_Notebook_Team_Biomass.ipynb&branch=main"
+  },
+  {
+    "title": "PART 1: SUMMARY",
+    "description": "",
+    "metadata": {},
+    "image": "build/_assets/previews/notebooks_science-hub-challenge-november-2026_Team4_Challenge2C_HeatVulnerability_Turin_preview.png",
+    "link": "notebooks/science-hub-challenge-november-2026/team4-challenge2c-heatvulnerability-turin",
+    "org": "ESA-eodashboards",
+    "repo": "eodashboard-notebooks",
+    "source": "local",
+    "path": "notebooks/science-hub-challenge-november-2026/Team4_Challenge2C_HeatVulnerability_Turin.ipynb",
+    "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/science-hub-challenge-november-2026/Team4_Challenge2C_HeatVulnerability_Turin.ipynb&branch=main"
+  },
+  {
+    "title": "PART 1: SUMMARY",
+    "description": "",
+    "metadata": {},
+    "image": "build/_assets/previews/notebooks_science-hub-challenge-november-2026_Challenge1C_FINAL 1_preview.png",
+    "link": "notebooks/science-hub-challenge-november-2026/challenge1c-final-1",
+    "org": "ESA-eodashboards",
+    "repo": "eodashboard-notebooks",
+    "source": "local",
+    "path": "notebooks/science-hub-challenge-november-2026/Challenge1C_FINAL 1.ipynb",
+    "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/science-hub-challenge-november-2026/Challenge1C_FINAL 1.ipynb&branch=main"
+  },
+  {
+    "title": "Raging Fires and Back to Baseline? Tracking Vegetation Resilience from Space",
+    "description": "",
+    "metadata": {},
+    "image": "build/_assets/previews/notebooks_science-hub-challenge-november-2026_Team3_Challenge_Vegetation resilience to fire_Notebook_preview.png",
+    "link": "notebooks/science-hub-challenge-november-2026/team3-challenge-vegetation-resilience-to-fire-note",
+    "org": "ESA-eodashboards",
+    "repo": "eodashboard-notebooks",
+    "source": "local",
+    "path": "notebooks/science-hub-challenge-november-2026/Team3_Challenge_Vegetation resilience to fire_Notebook.ipynb",
+    "gitpuller": "https://workspace.earthcode.eox.at/hub/user-redirect/git-pull?repo=https://github.com/ESA-eodashboards/eodashboard-notebooks&urlpath=lab/tree/eodashboard-notebooks/notebooks/science-hub-challenge-november-2026/Team3_Challenge_Vegetation resilience to fire_Notebook.ipynb&branch=main"
+  },
+  {
     "title": "Monitoring socio-economic activities with nighttime light maps",
     "description": "",
     "metadata": {},
